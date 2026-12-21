@@ -1,0 +1,39 @@
+{
+  "name": "prompt-ledger",
+  "version": "1.0.0",
+  "description": "PromptLedger, a local-first archive and cost ledger for LLM conversations in Obsidian.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Kim-Sunggu",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node esbuild.config.mjs production",
+    "test": "vitest run",
+    "lint": "eslint src",
+    "check:release": "node scripts/check-release.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.4"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-obsidianmd": "0.6.0",
+    "obsidian": "1.16.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2",
+    "yaml": "2.9.1"
+  },
+  "overrides": {
+    "eslint-plugin-n": {
+      "minimatch": "11.0.19"
+    }
+  }
+}

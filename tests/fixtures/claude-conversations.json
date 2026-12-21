@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "0c7e8f10-1111-4222-8333-444455556666",
+    "name": "Contract summary",
+    "created_at": "2026-11-20T08:00:00.000000Z",
+    "updated_at": "2026-11-20T08:05:00.000000Z",
+    "account": { "uuid": "acc" },
+    "chat_messages": [
+      { "uuid": "c1", "text": "Summarize the attached contract", "content": [{ "type": "text", "text": "Summarize the attached contract" }], "sender": "human", "created_at": "2026-11-20T08:00:00.000000Z", "attachments": [{ "file_name": "contract.txt", "file_type": "txt", "extracted_content": "The parties agree to a term of twelve months." }], "files": [{ "file_name": "logo.png" }] },
+      { "uuid": "c2", "text": "", "content": [{ "type": "thinking", "thinking": "internal" }, { "type": "text", "text": "It is a twelve-month contract." }, { "type": "tool_use", "name": "x", "input": {} }], "sender": "assistant", "created_at": "2026-11-20T08:00:05.000000Z", "attachments": [], "files": [] }
+    ]
+  },
+  { "uuid": "empty", "name": "", "created_at": "2026-11-20T08:00:00Z", "chat_messages": [] },
+  "not an object"
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "title": "Trip to Jeju",
+    "create_time": 1764900000.5,
+    "update_time": 1764903600.0,
+    "conversation_id": "6931a2b0-0000-4000-8000-000000000001",
+    "default_model_slug": "gpt-6-2-sol",
+    "current_node": "n6",
+    "mapping": {
+      "root": { "id": "root", "message": null, "parent": null, "children": ["n0"] },
+      "n0": { "id": "n0", "parent": "root", "children": ["n1"], "message": { "id": "m0", "author": { "role": "system" }, "create_time": null, "content": { "content_type": "text", "parts": ["Hidden system text"] }, "metadata": { "is_visually_hidden_from_conversation": true } } },
+      "n1": { "id": "n1", "parent": "n0", "children": ["n2", "n3"], "message": { "id": "m1", "author": { "role": "user" }, "create_time": 1764900001, "content": { "content_type": "text", "parts": ["제주도 3일 여행 일정을 짜 줘"] }, "metadata": {} } },
+      "n2": { "id": "n2", "parent": "n1", "children": [], "message": { "id": "m2-old", "author": { "role": "assistant" }, "create_time": 1764900010, "content": { "content_type": "text", "parts": ["Abandoned draft"] }, "metadata": { "model_slug": "gpt-6-luna" } } },
+      "n3": { "id": "n3", "parent": "n1", "children": ["n4"], "message": { "id": "m2", "author": { "role": "assistant" }, "create_time": 1764900020, "content": { "content_type": "text", "parts": ["Day 1: Seongsan. Day 2: Hallasan. Day 3: Hyeopjae."] }, "metadata": { "model_slug": "gpt-6-2-sol" } } },
+      "n4": { "id": "n4", "parent": "n3", "children": ["n5"], "message": { "id": "m3", "author": { "role": "user" }, "create_time": 1764900100, "content": { "content_type": "multimodal_text", "parts": [{ "content_type": "image_asset_pointer", "asset_pointer": "sediment://file_abc123", "width": 1, "height": 1 }, "What is in this photo?"] }, "metadata": { "attachments": [{ "id": "file_abc123", "name": "beach.png" }] } } },
+      "n5": { "id": "n5", "parent": "n4", "children": ["n6"], "message": { "id": "m4", "author": { "role": "assistant" }, "create_time": 1764900105, "content": { "content_type": "thoughts", "thoughts": [{ "content": "internal" }] }, "metadata": {} } },
+      "n6": { "id": "n6", "parent": "n5", "children": [], "message": { "id": "m5", "author": { "role": "assistant" }, "create_time": 1764900110, "content": { "content_type": "text", "parts": ["A beach at sunset."] }, "metadata": { "model_slug": "gpt-6-2-sol" } } }
+    }
+  },
+  {
+    "title": "Regex help",
+    "create_time": 1762300000,
+    "update_time": 1762300100,
+    "conversation_id": "6931a2b0-0000-4000-8000-000000000002",
+    "default_model_slug": "auto",
+    "current_node": "b",
+    "mapping": {
+      "a": { "id": "a", "parent": null, "children": ["b"], "message": { "id": "r1", "author": { "role": "user" }, "create_time": 1762300000, "content": { "content_type": "text", "parts": ["Match an ISO date"] }, "metadata": {} } },
+      "b": { "id": "b", "parent": "a", "children": [], "message": { "id": "r2", "author": { "role": "assistant" }, "create_time": 1762300010, "content": { "content_type": "text", "parts": ["```js\n/^\\d{4}-\\d{2}-\\d{2}$/\n```"] }, "metadata": {} } }
+    }
+  },
+  { "title": "Damaged record", "create_time": 1762300000 }
+]

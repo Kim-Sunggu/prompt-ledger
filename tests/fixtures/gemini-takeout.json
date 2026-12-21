@@ -1,0 +1,7 @@
+[
+  { "header": "Gemini Apps", "title": "Prompted And in winter?", "time": "2026-12-01T10:05:00.000Z", "products": ["Gemini Apps"], "safeHtmlItem": [{ "html": "<p>Pack a <strong>warm coat</strong> &amp; gloves.</p>" }] },
+  { "header": "Gemini Apps", "title": "Prompted What should I pack for Seoul?", "time": "2026-12-01T10:00:00.000Z", "products": ["Gemini Apps"], "attachedFiles": ["list.pdf"], "safeHtmlItem": [{ "html": "<ul><li>Passport</li><li>Adapter</li></ul>" }] },
+  { "header": "Gemini Apps", "title": "Prompted Another day", "time": "2026-12-03T10:00:00.000Z", "products": ["Gemini Apps"], "safeHtmlItem": [{ "html": "<p>Hello</p>" }] },
+  { "header": "Gemini Apps", "title": "Used Gemini Apps", "time": "2026-12-03T11:00:00.000Z", "products": ["Gemini Apps"] },
+  { "header": "Search", "title": "Searched for something", "time": "2026-12-03T11:00:00.000Z", "products": ["Search"] }
+]

@@ -1,0 +1,86 @@
+.prompt-ledger-hidden {
+  display: none;
+}
+
+.prompt-ledger-error {
+  color: var(--text-error);
+}
+
+.prompt-ledger-progress {
+  width: 100%;
+}
+
+.prompt-ledger-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--size-4-3);
+  margin-bottom: var(--size-4-4);
+}
+
+.prompt-ledger-card {
+  padding: var(--size-4-3);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+}
+
+.prompt-ledger-card.is-over-budget {
+  border-color: var(--text-error);
+}
+
+.prompt-ledger-card-label {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.prompt-ledger-card-value {
+  font-size: var(--font-ui-larger);
+  font-variant-numeric: tabular-nums;
+}
+
+.prompt-ledger-scroll {
+  overflow-x: auto;
+}
+
+.prompt-ledger-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.prompt-ledger-dashboard th,
+.prompt-ledger-dashboard td {
+  padding: var(--size-4-1) var(--size-4-2);
+  border-bottom: 1px solid var(--background-modifier-border);
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.prompt-ledger-dashboard th:first-child,
+.prompt-ledger-dashboard td:first-child {
+  text-align: start;
+}
+
+.prompt-ledger-bar {
+  display: block;
+  width: 100%;
+  min-width: 5rem;
+  height: 4px;
+}
+
+.prompt-ledger-settings textarea {
+  width: 100%;
+  min-width: 14rem;
+  min-height: 5rem;
+}
+
+.prompt-ledger-wide {
+  display: block;
+}
+
+.prompt-ledger-wide .setting-item-control {
+  margin-top: var(--size-4-2);
+}
+
+.prompt-ledger-wide textarea {
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+}

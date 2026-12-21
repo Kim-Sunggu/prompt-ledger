@@ -1,0 +1,1 @@
+{ "title": "Local JSON", "model": "qwen-3", "messages": [ { "role": "system", "content": "Be brief." }, { "role": "user", "content": [{ "type": "text", "text": "Hi" }] }, { "role": "assistant", "content": "Hello." }, { "role": "alien", "content": "ignored" } ] }

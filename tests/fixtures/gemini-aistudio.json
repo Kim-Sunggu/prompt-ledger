@@ -1,0 +1,10 @@
+{
+  "runSettings": { "model": "models/gemini-3.8-flash" },
+  "chunkedPrompt": {
+    "chunks": [
+      { "text": "Explain tides", "role": "user", "tokenCount": 3 },
+      { "text": "Thinking about it", "role": "model", "isThought": true },
+      { "text": "The moon pulls the water.", "role": "model" }
+    ]
+  }
+}

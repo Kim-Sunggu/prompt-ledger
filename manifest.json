@@ -1,0 +1,10 @@
+{
+  "id": "prompt-ledger",
+  "name": "PromptLedger",
+  "version": "1.0.0",
+  "minAppVersion": "1.11.4",
+  "description": "Import ChatGPT, Claude, Gemini, and local Markdown conversation logs into structured notes, and track token usage and estimated LLM costs locally with optional Pro batch sync and reports.",
+  "author": "Kim-Sunggu",
+  "authorUrl": "https://github.com/Kim-Sunggu",
+  "isDesktopOnly": false
+}
