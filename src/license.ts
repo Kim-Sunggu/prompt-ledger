@@ -30,9 +30,9 @@ export interface PolarConfig {
 
 export const POLAR_CONFIG: PolarConfig = {
   apiBase: "https://api.polar.sh", // Sandbox: https://sandbox-api.polar.sh
-  organizationId: "",
-  benefitId: "",
-  checkoutUrl: "",
+  organizationId: "f83a0709-3db4-4e6e-b914-1b1b3edc84be",
+  benefitId: "80dbf33f-2759-4719-be5f-f9d8798db273",
+  checkoutUrl: "https://buy.polar.sh/polar_cl_8dYCmqOLrDniLLLqGrFTUsQQL7UHNDomFME660xX6tU",
 };
 
 export const HOUR = 60 * 60 * 1000;
